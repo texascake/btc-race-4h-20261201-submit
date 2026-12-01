@@ -1,5 +1,9 @@
 # BTC scalp race — Core 80 + Pacer $100
 
+[![make.fun](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![Rank](https://make.fun/badge/btc-race-4h-20261201-1000/texascake/btc-race-4h-20261201-submit/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![Reward](https://make.fun/badge/btc-race-4h-20261201-1000/texascake/btc-race-4h-20261201-submit/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+
 Entry for `btc-race-4h-20261201-1000` (make.fun). Bot: `main.ts` (Node 22,
 erasable TypeScript, stdlib + vendored SDK only).
 
